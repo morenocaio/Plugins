@@ -1,0 +1,11 @@
+{
+  "name": "astro-cinematic-image-upgrade",
+  "version": "1.0.3",
+  "description": "Cinematic, reference-faithful image enhancement with controlled HDR tonality and 8K UHD as a supported-output target.",
+  "author": {
+    "name": "Caio Moreno"
+  },
+  "skills": [
+    "skills/astro-cinematic-image-upgrade"
+  ]
+}
