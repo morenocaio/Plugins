@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 220" role="img" aria-labelledby="title desc">
+<title id="title">Estrutura de uma função quadrática</title><desc id="desc">f de x igual a ax ao quadrado, termo quadrático, mais bx, termo linear, mais c, termo constante. a diferente de zero.</desc>
+<rect width="640" height="220" rx="12" fill="#faf9f6"/>
+<g font-family="system-ui,sans-serif" font-weight="700" font-size="36" text-anchor="middle">
+<text x="105" y="56" fill="#252525">f(x) =</text><text x="225" y="56" fill="#68409a">ax²</text><text x="295" y="56" fill="#333">+</text><text x="365" y="56" fill="#17654b">bx</text><text x="435" y="56" fill="#333">+</text><text x="505" y="56" fill="#92520b">c</text></g>
+<g fill="none" stroke-width="2"><path d="M225 65 V83 H120 V105" stroke="#68409a"/><path d="M365 65 V83 H320 V105" stroke="#17654b"/><path d="M505 65 V105" stroke="#92520b"/></g>
+<rect x="24" y="105" width="192" height="66" rx="8" fill="#e9dff6"/><rect x="224" y="105" width="192" height="66" rx="8" fill="#d8ece2"/><rect x="424" y="105" width="192" height="66" rx="8" fill="#f8e5bb"/>
+<g text-anchor="middle" font-family="system-ui,sans-serif" fill="#262626"><g font-size="18" font-weight="700"><text x="120" y="130">[Q] Quadrático</text><text x="320" y="130">[L] Linear</text><text x="520" y="130">[C] Constante</text></g><g font-size="14"><text x="120" y="151">Grau 2</text><text x="320" y="151">Grau 1</text><text x="520" y="151">Independe de x</text></g><text x="320" y="199" font-size="15">Condição: a ≠ 0</text></g></svg>

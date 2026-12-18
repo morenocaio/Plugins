@@ -2,7 +2,7 @@
 
 CORT (Compreender → Operar → Recuperar → Transferir) é organização didática deste projeto, não protocolo integrado validado. Ver fontes.md. Priorizar recuperação ativa e prática distribuída; adequar exemplos, gráficos e autoexplicação à matéria.
 
-1. **Compreender:** cenário, questão orientadora, pré-requisito mínimo, representação fiel, contraste, limite e objetivo observável.
+1. **Compreender:** cenário, questão orientadora, pré-requisito mínimo ensinado, representação fiel, leitura estrutural, papéis dos símbolos, mecanismo, contraste, limite e objetivo observável. Aplicar a ponte de compreensão; não reduzir a definição a uma frase sem contexto.
 2. **Operar:** exemplo resolvido com razões, passo a completar e problema independente. Retirar suporte gradualmente.
 3. **Recuperar:** fechar material e explicar, desenhar, reconstruir relação ou resolver; conferir depois. Familiaridade não equivale a lembrança.
 4. **Transferir:** variar contexto e selecionar método, não apenas trocar números. Comparar casos e contraexemplos; intercalar após introduzir cada tipo.

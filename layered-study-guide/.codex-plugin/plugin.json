@@ -1,7 +1,7 @@
 {
   "name": "layered-study-guide",
-  "version": "2.0.1",
-  "description": "Guias de estudo em camadas, em português brasileiro, com rigor, diagnóstico, semântica, mapas, fluxogramas, prática e revisão. Prioriza qualidade verificável.",
+  "version": "2.1.0",
+  "description": "Guias de estudo em português com contexto, raciocínio explícito, exemplos claros, hierarquia visual, prática e rigor.",
   "author": {
     "name": "Caio Moreno"
   },
@@ -9,7 +9,7 @@
   "interface": {
     "displayName": "Layered Study Guide",
     "shortDescription": "Estudo em camadas e rigor",
-    "longDescription": "Transforma matérias e fontes em guias de estudo em português brasileiro, com três camadas, linguagem técnica controlada, dicionário semântico, mapas, fluxogramas, prática e revisão. Reduz o escopo quando necessário para preservar a qualidade.",
+    "longDescription": "Ensina por contexto, leitura estrutural, mecanismo, exemplos trabalhados e contraste, com três camadas, dicionário semântico, gráficos e revisão. Simplifica a linguagem sem eliminar a lógica e reduz escopo quando necessário.",
     "developerName": "Caio Moreno",
     "category": "Education & Research",
     "capabilities": [

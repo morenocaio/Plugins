@@ -1,5 +1,13 @@
 # Histórico
 
+## 2.1.0 — 17/12/2026 — Compreensão Semântica
+
+- Ponte de compreensão obrigatória; LTC-BR deixa de perseguir tamanho de frase e preserva conexões, operações e condições.
+- Hierarquia tipográfica e paleta semântica consistente com rótulos acessíveis e fallback Markdown.
+- Exemplo trabalhado de função quadrática e dois diagramas SVG, com contraste isolado de coeficientes e distinção entre função afim e quadrática.
+- Portões Q9–Q11 e novos casos de aceitação. Mantidos créditos, segurança e privacidade.
+- Não há comprovação de instalação ou eficácia pedagógica nesta revisão.
+
 ## 2.0.1 — 17/12/2026 — edição pública
 
 - Edição pública derivada do pacote 2.0.0; textos de instrução e exemplos revisados e condensados para publicação, sem perfil pessoal.

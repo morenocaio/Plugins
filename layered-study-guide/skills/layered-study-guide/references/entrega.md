@@ -9,3 +9,6 @@ O utilitário local `scripts/auditar.py paginas arquivo.pdf C01 C02` localiza ID
 
 ## Entregáveis
 Guia principal, gabarito separado com IDs iguais quando permitido, diagramas incorporados ou SVG se útil e ficha de revisão opcional. Evitar formatos redundantes. Conferir existência, UTF-8, fórmulas, links, páginas, figuras, ausência de placeholders e respostas ocultas. Inserir marca de procedência da metodologia discretamente no rodapé, sem atribuir material de terceiros. Se ferramenta indisponível, declarar e usar alternativa confiável.
+
+## Renderização semântica
+Em documento com suporte real a cor, renderizar termos e legendas com a paleta semântica e verificar contraste, consistência, expoentes e sinais após exportação. Em Markdown simples, usar negrito e rótulos explícitos, sem prometer cor. Em todo formato, manter uma expressão completa legível e uma explicação textual das partes. Usar gráficos reais quando úteis, não imagens decorativas nem fórmulas distorcidas.

@@ -1,7 +1,7 @@
 # Layered Study Guide
 
 **© 2026 Caio Moreno — [@morenocaio](https://github.com/morenocaio)**  
-Edição pública 2.0.1 · português brasileiro · 17 de dezembro de 2026
+Edição pública 2.1.0 · português brasileiro · 17 de dezembro de 2026
 
 > Qualidade antes da quantidade. É preferível ensinar corretamente um conceito a apresentar uma matéria inteira superficialmente.
 
@@ -19,6 +19,14 @@ Projeto original de Caio Moreno, com revisão metodológica e técnica assistida
 - Síntese por conceito, exercícios proporcionais ao objetivo e gabarito separado.
 - Sumário navegável e páginas físicas apenas quando renderizadas e verificadas.
 - Portões de qualidade: produzir, recortar ou bloquear quando as fontes, pré-requisitos ou capacidades não sustentarem um guia confiável.
+
+## Novidade 2.1 — Compreensão Semântica
+
+Simplificação de linguagem sem perda de lógica. A ponte obrigatória conecta contexto, estrutura, leitura, mecanismo, exemplo resolvido, contraste e generalização. Hierarquia visual: conceitos e papéis destacados, cores consistentes com legendas e alternativa textual. Não presumir domínio nem substituir explicação por resumo. A auditoria rejeita saltos lógicos, abreviações obscuras e gráficos contraditórios.
+
+[Exemplo completo: função quadrática](skills/layered-study-guide/examples/guia-quadratica.md)
+
+![Partes de uma função quadrática](skills/layered-study-guide/examples/quadratica-estrutura.svg)
 
 ## Fluxo
 
@@ -55,7 +63,7 @@ Não há serviço próprio, conta externa obrigatória, chave de API, telemetria
 | `plugin.json`, `.codex-plugin/plugin.json` | Manifestos e identidade |
 | `skills/layered-study-guide/SKILL.md` | Motor de instruções |
 | `skills/layered-study-guide/references/` | Método, LTC-BR, qualidade, semântica, perfil, fontes, disciplinas, template e entrega |
-| `skills/layered-study-guide/examples/` | Guia de raiz quadrada, gabarito e casos de aceitação |
+| `skills/layered-study-guide/examples/` | Guias de raiz quadrada e função quadrática, diagramas SVG, gabarito e casos de aceitação |
 | `skills/layered-study-guide/scripts/auditar.py` | Auditoria estrutural e localização de páginas |
 | `skills/layered-study-guide/tests/` | Testes locais |
 | [SECURITY.md](SECURITY.md), [PRIVACY.md](PRIVACY.md) | Segurança e proteção de dados |
